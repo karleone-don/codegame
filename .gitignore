@@ -1,0 +1,74 @@
+# =====================
+# Unity generated folders
+# =====================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory Captures
+[Mm]emoryCaptures/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+
+# Unity crash reports
+sysinfo.txt
+
+# =====================
+# Build results
+# =====================
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Rider / VS / VSCode
+# =====================
+.vs/
+.idea/
+.vscode/
+
+# =====================
+# JetBrains Rider
+# =====================
+*.sln.iml
+
+# =====================
+# Addressables (если используешь)
+# =====================
+[Bb]uild/Addressables/
+
+# =====================
+# Addressables / StreamingAssets (если генерится)
+# =====================
+StreamingAssets/aa.meta
+StreamingAssets/aa/
+
+# =====================
+# Unity Package Manager
+# =====================
+Packages/packages-lock.json
